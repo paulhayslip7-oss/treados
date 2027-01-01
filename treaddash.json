@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "2.3",
+  "versionCode": 21,
+  "versionName": "2.4",
   "apkUrl": "https://raw.githubusercontent.com/paulhayslip7-oss/treados/main/treaddash.apk",
-  "notes": "Premium race experience. Every race now has its own visual identity — coastal, waterfront, mountain, countryside, desert or city — with an original scenic backdrop and its route traced in the background. Redesigned race cards show that scenery, the elevation profile, your best time and distance/gain/difficulty at a glance. Entering a race plays a cinematic Race Day intro (course name, scenery, an animated route draw, target time, elevation gain and a get-ready countdown) — it's informational only and never starts the belt; you can skip it or turn it off in Settings. Finishing a race gives you a shareable Finisher card (course outline, finish time, target comparison and key stats), clearly marked a simulation. The race-day screen is tinted to each course's colors. No fabricated data — all terrain, routes and elevation come from the verified course library."
+  "notes": "Design polish pass. Tasteful motion inspired by modern UI effect libraries, rebuilt in lightweight vanilla code (no new frameworks) and kept easy on the tablet: screen headings now carry a subtle shine; glass cards catch a soft spotlight that follows your touch; primary action buttons emit a quick spark when pressed; and the Start race button is wrapped in a gently orbiting light tinted to the course's colors. Everything respects your device's reduced-motion setting and changes nothing about how the treadmill is controlled or what data is shown."
 }
