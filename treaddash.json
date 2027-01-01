@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "1.8",
+  "versionCode": 16,
+  "versionName": "1.9",
   "apkUrl": "https://raw.githubusercontent.com/paulhayslip7-oss/treados/main/treaddash.apk",
-  "notes": "Race library expanded to 28 courses: 5 new 5Ks, 5 10Ks, 5 half marathons, and 10 IRONMAN 70.3 runs, each built from real Ride with GPS route geometry + elevation (no fabricated terrain). New left nav rail with labels. Library gains category filters (5K/10K/Half/70.3/Local/Favorites), sorting, and per-profile favorites; cards show location, elevation preview, difficulty and lap count. Distance-aware target-time options per race distance. Verified lap structure (e.g. Texas 3 loops, most 70.3 runs 2). Existing 3 courses, records and history preserved."
+  "notes": "Phase A fixes. Bluetooth heart rate now discovers straps correctly: fixed the legacy Android-13 permission bug (requests Location at runtime, scans unfiltered, seeds already-paired devices) and added a full BT manager — live BPM, battery, connect/disconnect/forget/rescan, per-profile preferred strap with auto-reconnect. Workout navigation: a floating Return-to-Workout bar now appears on every other screen while a workout runs (time/distance/HR, Pause, End), the workout keeps recording and HR stays connected across screens, and the nav rail stays available. Controls simplified to Pause and a red End (with confirm); Stop Belt removed from the UI but its safety stop preserved, applied across standard, race and structured workouts."
 }
