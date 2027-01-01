@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "5.3",
+  "versionCode": 33,
+  "versionName": "5.4",
   "apkUrl": "https://raw.githubusercontent.com/paulhayslip7-oss/treados/main/treaddash.apk",
-  "notes": "Profile photos on the Who's here screen, with larger circles. Tap Add profile photos and type your code once to show them."
+  "notes": "Guest now has a photo too. If you haven't added the other profile photos yet, tap Add profile photos on the Who's here screen and type your code once."
 }
