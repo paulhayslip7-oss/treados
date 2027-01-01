@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "5.0",
+  "versionCode": 30,
+  "versionName": "5.1",
   "apkUrl": "https://raw.githubusercontent.com/paulhayslip7-oss/treados/main/treaddash.apk",
-  "notes": "Back and Home are now in the top-left corner of every screen. Races start with one confirmation: the intro plays, then the belt starts by itself at 2.0 mph. Four pacing strategies: manual, steady, negative split and terrain adaptive. Automatic race speed stays locked until the Speed Shift treadmill check has passed. Virtual Caroline is now only your TrainingPeaks calendar and workouts, with all AI removed. New Athlete page for your whole training history."
+  "notes": "Races with automatic pacing now start the belt 2 mph under the first target speed instead of at 2.0 mph. The confirmation and the race intro show the exact starting speed. Manual races still start at 2.0 mph."
 }
