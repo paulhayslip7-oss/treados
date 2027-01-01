@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "2.8",
+  "versionCode": 26,
+  "versionName": "2.9",
   "apkUrl": "https://raw.githubusercontent.com/paulhayslip7-oss/treados/main/treaddash.apk",
-  "notes": "New: Pulse Control. Pick a heart rate and your speed follows it. Starts in Coach mode, which suggests speeds for you to accept. Automatic speed stays locked until you pass the treadmill check on the Pulse Control screen, with nobody on the belt. Heart rate segments in structured workouts now use Pulse Control too, with custom ranges and speed limits. If the belt is ever moving with no workout open, a Stop belt button now appears."
+  "notes": "The heart button now opens a redesigned Pulse Control setup: a large heart rate dial, your five zones, quick-start presets, and your heart rate monitor on the same screen. A short check runs before the belt starts, then the dial turns into the live workout. Automatic speed still needs the treadmill check."
 }
