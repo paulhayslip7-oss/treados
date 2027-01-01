@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "3.0",
+  "versionCode": 28,
+  "versionName": "4.0",
   "apkUrl": "https://raw.githubusercontent.com/paulhayslip7-oss/treados/main/treaddash.apk",
-  "notes": "New: Speed Shift. Set two to four speeds, then switch between them with one tap while a graph of your run builds live. Save setups, run timed plans you approve first, and turn a finished session into a repeatable workout. Also new: a Quick Pad of large speed and incline buttons for ordinary runs. Speed Shift needs a short treadmill check before its first use."
+  "notes": "New: Virtual Caroline. Bring in your TrainingPeaks calendar and history, see today's workout, review it and run it. Includes a training calendar, adjustments you approve, live notes, post-run analysis, race prep and an optional AI conversation. Important fix: when a structured workout or race finishes by itself, the belt now stops. Before this update it kept moving until stopped."
 }
