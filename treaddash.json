@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "2.6",
+  "versionCode": 24,
+  "versionName": "2.7",
   "apkUrl": "https://raw.githubusercontent.com/paulhayslip7-oss/treados/main/treaddash.apk",
-  "notes": "Workout screen redesign: it is now two swipeable pages. Page 1 (Controls) keeps the data dashboard up top plus the speed and incline pads. Page 2 (Track & heart) shows the live lane track on the left and a live heart-rate panel on the right (current BPM, zone, HR graph, avg/max/% max), with per-mile splits color-coded by heart-rate zone below. Swipe left/right or tap the switcher at the top. Also: the full-screen track speed pad now has large 4-8 buttons (bigger tap targets for running pace), not just larger numbers."
+  "notes": "New Metrics: Overview with training calendar, Analytics, Achievements, Personal Records, Goals, Race Results, Workout History and a year recap. Trophies and goals also appear when you finish a workout. Fixes: races ended early no longer count as finishes, and heart-rate zones now follow your chosen zone method everywhere. The old Analytics tab is now called Live."
 }
