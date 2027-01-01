@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "2.1",
+  "versionCode": 19,
+  "versionName": "2.2",
   "apkUrl": "https://raw.githubusercontent.com/paulhayslip7-oss/treados/main/treaddash.apk",
-  "notes": "Customizable workout metrics + immersive expanded track. Every metric tile on the Workout screen is now yours to shape: long-press any tile (or tap Customize) to change the metric (time, pace/speed, heart rate incl. zone/time-in-zone/%max, elevation, grade-adjusted pace, aerobic efficiency, lap data and more), pick a visualization (large number, gauge, bar, sparkline, line graph, HR-zone indicator, target-vs-actual), resize, reorder or remove it. Start from six built-in layouts (Classic Run, Endurance, Heart Rate Focus, Race Performance, Minimalist, Advanced Analytics); everything saves per profile (Guest is temporary). Only accurately measurable metrics are offered. Expand the Live track to a full-screen immersive view: a large top metric bar, the dimensional track with its central lap panel, and a side-by-side control center with a 1-12 speed grid and incline grid that show your requested setting vs the treadmill's confirmed setting. Pause and End stay reachable throughout. Liquid Glass preserved; all safety limits unchanged."
+  "notes": "Immersive track refinement: the speed and incline pads now live inside the center of the track infield (with a lap strip above and Pause / End below) instead of a bottom bar, so the full track oval — both straights, the start/finish line and your runner — stays visible all around and nothing covers the lanes. Also in this release: fully customizable workout metrics (long-press any tile to change metric, visualization, size, order) with six built-in layouts saved per profile, and interactive mile & milestone celebrations. Liquid Glass preserved; all safety limits unchanged."
 }
