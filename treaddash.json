@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "2.0",
+  "versionCode": 18,
+  "versionName": "2.1",
   "apkUrl": "https://raw.githubusercontent.com/paulhayslip7-oss/treados/main/treaddash.apk",
-  "notes": "Interactive mile & distance celebrations. Complete a mile or hit a milestone (1 mi, 5K, 10K, 13.1, marathon, 50K, plus lifetime-mileage marks) and a Liquid Glass overlay shows your split, heart rate and pace with a rotating effects library (confetti, fireworks, gold bursts, shockwaves, lightning, shooting stars, ribbons, stadium lights, speed streaks, checkered flags). Fastest mile and personal-best splits get a gold treatment; major milestones are bigger and louder. Celebrations never block your controls, recording or heart rate, respect your device's reduced-motion setting, and are tunable per profile in Settings (Off / Subtle / Standard / Stadium) with an optional spoken split."
+  "notes": "Customizable workout metrics + immersive expanded track. Every metric tile on the Workout screen is now yours to shape: long-press any tile (or tap Customize) to change the metric (time, pace/speed, heart rate incl. zone/time-in-zone/%max, elevation, grade-adjusted pace, aerobic efficiency, lap data and more), pick a visualization (large number, gauge, bar, sparkline, line graph, HR-zone indicator, target-vs-actual), resize, reorder or remove it. Start from six built-in layouts (Classic Run, Endurance, Heart Rate Focus, Race Performance, Minimalist, Advanced Analytics); everything saves per profile (Guest is temporary). Only accurately measurable metrics are offered. Expand the Live track to a full-screen immersive view: a large top metric bar, the dimensional track with its central lap panel, and a side-by-side control center with a 1-12 speed grid and incline grid that show your requested setting vs the treadmill's confirmed setting. Pause and End stay reachable throughout. Liquid Glass preserved; all safety limits unchanged."
 }
