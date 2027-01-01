@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "2.4",
+  "versionCode": 22,
+  "versionName": "2.5",
   "apkUrl": "https://raw.githubusercontent.com/paulhayslip7-oss/treados/main/treaddash.apk",
-  "notes": "Design polish pass. Tasteful motion inspired by modern UI effect libraries, rebuilt in lightweight vanilla code (no new frameworks) and kept easy on the tablet: screen headings now carry a subtle shine; glass cards catch a soft spotlight that follows your touch; primary action buttons emit a quick spark when pressed; and the Start race button is wrapped in a gently orbiting light tinted to the course's colors. Everything respects your device's reduced-motion setting and changes nothing about how the treadmill is controlled or what data is shown."
+  "notes": "Fixes: (1) the End workout button now works directly from the full-screen track view (the confirm used to open behind it). (2) The speed pad in the full-screen track is larger, and the running-range numbers 4-8 are enlarged for easy tapping at pace. (3) On the Workout Complete screen the bottom toolbar (History / Export / TCX / Share / Done) now stays pinned while you scroll. (4) In the race Setup screen the course map now fills its area to the route's shape instead of leaving a half-empty rectangle."
 }
