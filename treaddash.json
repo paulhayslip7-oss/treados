@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "1.7",
+  "versionCode": 15,
+  "versionName": "1.8",
   "apkUrl": "https://raw.githubusercontent.com/paulhayslip7-oss/treados/main/treaddash.apk",
-  "notes": "New race experience: Who's Here gateway, pre-workout dashboard, simplified per-course Setup Race with distance-aware target times and auto-calculated splits, and a dedicated full-screen race-day interface — live geographic course map (trail, runner + pacer dots, overview/follow), real-time elevation with course-vs-belt grade, Garmin heart-rate zones with live graph, virtual pacer, verified multi-lap tracking, and race-specific completion report with lap splits."
+  "notes": "Race library expanded to 28 courses: 5 new 5Ks, 5 10Ks, 5 half marathons, and 10 IRONMAN 70.3 runs, each built from real Ride with GPS route geometry + elevation (no fabricated terrain). New left nav rail with labels. Library gains category filters (5K/10K/Half/70.3/Local/Favorites), sorting, and per-profile favorites; cards show location, elevation preview, difficulty and lap count. Distance-aware target-time options per race distance. Verified lap structure (e.g. Texas 3 loops, most 70.3 runs 2). Existing 3 courses, records and history preserved."
 }
