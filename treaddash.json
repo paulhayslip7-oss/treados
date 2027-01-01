@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "1.6",
+  "versionCode": 14,
+  "versionName": "1.7",
   "apkUrl": "https://raw.githubusercontent.com/paulhayslip7-oss/treados/main/treaddash.apk",
-  "notes": "Redesigned Workout Complete screen: celebratory confetti, count-up distance, big hero stats, animated heart-rate zone chart, detailed mile splits, achievements, and interactive analytics charts."
+  "notes": "New race experience: Who's Here gateway, pre-workout dashboard, simplified per-course Setup Race with distance-aware target times and auto-calculated splits, and a dedicated full-screen race-day interface — live geographic course map (trail, runner + pacer dots, overview/follow), real-time elevation with course-vs-belt grade, Garmin heart-rate zones with live graph, virtual pacer, verified multi-lap tracking, and race-specific completion report with lap splits."
 }
