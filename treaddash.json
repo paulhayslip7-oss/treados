@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "2.7",
+  "versionCode": 25,
+  "versionName": "2.8",
   "apkUrl": "https://raw.githubusercontent.com/paulhayslip7-oss/treados/main/treaddash.apk",
-  "notes": "New Metrics: Overview with training calendar, Analytics, Achievements, Personal Records, Goals, Race Results, Workout History and a year recap. Trophies and goals also appear when you finish a workout. Fixes: races ended early no longer count as finishes, and heart-rate zones now follow your chosen zone method everywhere. The old Analytics tab is now called Live."
+  "notes": "New: Pulse Control. Pick a heart rate and your speed follows it. Starts in Coach mode, which suggests speeds for you to accept. Automatic speed stays locked until you pass the treadmill check on the Pulse Control screen, with nobody on the belt. Heart rate segments in structured workouts now use Pulse Control too, with custom ranges and speed limits. If the belt is ever moving with no workout open, a Stop belt button now appears."
 }
