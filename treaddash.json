@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "1.9",
+  "versionCode": 17,
+  "versionName": "2.0",
   "apkUrl": "https://raw.githubusercontent.com/paulhayslip7-oss/treados/main/treaddash.apk",
-  "notes": "Phase A fixes. Bluetooth heart rate now discovers straps correctly: fixed the legacy Android-13 permission bug (requests Location at runtime, scans unfiltered, seeds already-paired devices) and added a full BT manager — live BPM, battery, connect/disconnect/forget/rescan, per-profile preferred strap with auto-reconnect. Workout navigation: a floating Return-to-Workout bar now appears on every other screen while a workout runs (time/distance/HR, Pause, End), the workout keeps recording and HR stays connected across screens, and the nav rail stays available. Controls simplified to Pause and a red End (with confirm); Stop Belt removed from the UI but its safety stop preserved, applied across standard, race and structured workouts."
+  "notes": "Interactive mile & distance celebrations. Complete a mile or hit a milestone (1 mi, 5K, 10K, 13.1, marathon, 50K, plus lifetime-mileage marks) and a Liquid Glass overlay shows your split, heart rate and pace with a rotating effects library (confetti, fireworks, gold bursts, shockwaves, lightning, shooting stars, ribbons, stadium lights, speed streaks, checkered flags). Fastest mile and personal-best splits get a gold treatment; major milestones are bigger and louder. Celebrations never block your controls, recording or heart rate, respect your device's reduced-motion setting, and are tunable per profile in Settings (Off / Subtle / Standard / Stadium) with an optional spoken split."
 }
