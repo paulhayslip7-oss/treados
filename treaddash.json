@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "2.5",
+  "versionCode": 23,
+  "versionName": "2.6",
   "apkUrl": "https://raw.githubusercontent.com/paulhayslip7-oss/treados/main/treaddash.apk",
-  "notes": "Fixes: (1) the End workout button now works directly from the full-screen track view (the confirm used to open behind it). (2) The speed pad in the full-screen track is larger, and the running-range numbers 4-8 are enlarged for easy tapping at pace. (3) On the Workout Complete screen the bottom toolbar (History / Export / TCX / Share / Done) now stays pinned while you scroll. (4) In the race Setup screen the course map now fills its area to the route's shape instead of leaving a half-empty rectangle."
+  "notes": "Workout screen redesign: it is now two swipeable pages. Page 1 (Controls) keeps the data dashboard up top plus the speed and incline pads. Page 2 (Track & heart) shows the live lane track on the left and a live heart-rate panel on the right (current BPM, zone, HR graph, avg/max/% max), with per-mile splits color-coded by heart-rate zone below. Swipe left/right or tap the switcher at the top. Also: the full-screen track speed pad now has large 4-8 buttons (bigger tap targets for running pace), not just larger numbers."
 }
