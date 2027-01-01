@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "2.9",
+  "versionCode": 27,
+  "versionName": "3.0",
   "apkUrl": "https://raw.githubusercontent.com/paulhayslip7-oss/treados/main/treaddash.apk",
-  "notes": "The heart button now opens a redesigned Pulse Control setup: a large heart rate dial, your five zones, quick-start presets, and your heart rate monitor on the same screen. A short check runs before the belt starts, then the dial turns into the live workout. Automatic speed still needs the treadmill check."
+  "notes": "New: Speed Shift. Set two to four speeds, then switch between them with one tap while a graph of your run builds live. Save setups, run timed plans you approve first, and turn a finished session into a repeatable workout. Also new: a Quick Pad of large speed and incline buttons for ordinary runs. Speed Shift needs a short treadmill check before its first use."
 }
